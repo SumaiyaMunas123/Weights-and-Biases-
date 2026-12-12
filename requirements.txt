@@ -1,0 +1,31 @@
+# Inferred from the existing experiment notebook imports and setup cells.
+# Versions are not recorded here unless the notebook specifies a constraint.
+accelerate  # TODO: validate and pin the pilot version
+bitsandbytes>=0.46.1
+datasets<3.0.0
+fschat  # TODO: validate and pin the pilot version
+gdown  # TODO: validate and pin the pilot version
+google-generativeai  # TODO: validate and pin the pilot version
+huggingface-hub  # TODO: validate and pin the pilot version
+numpy  # TODO: validate and pin the pilot version
+openai  # TODO: validate and pin the pilot version
+openpyxl  # TODO: validate and pin the pilot version
+pandas  # TODO: validate and pin the pilot version
+peft  # TODO: validate and pin the pilot version
+PyYAML  # TODO: validate and pin the pilot version
+requests  # TODO: validate and pin the pilot version
+rouge  # TODO: validate and pin the pilot version
+sentencepiece  # TODO: validate and pin the pilot version
+torch  # TODO: use the Colab-compatible version
+torchao  # TODO: validate and pin the pilot version
+tqdm  # TODO: validate and pin the pilot version
+transformers  # TODO: validate and pin the pilot version
+wandb  # TODO: validate and pin the pilot version
+
+# These are installed from notebook-cloned local repositories, not from this
+# requirements file. Confirm their exact sources and versions:
+# OpenPromptInjection
+# llmagentprotector (imported from the editable ppa clone)
+# pishield (imported from the editable PIShield clone)
+
+# google.colab is provided by Colab and is not a pip dependency.

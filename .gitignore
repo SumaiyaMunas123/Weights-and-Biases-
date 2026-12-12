@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials and local environment
+.env
+.env.*
+*token*
+
+# Weights & Biases
+wandb/
+
+# Local data and generated experiment files
+*.xlsx
+meajor_cache.csv
+payload_files/
+payload_pool.csv
+items_meta.csv
+stageA.csv
+stageB_pishield.csv
+stageC_datasentinel.csv
+all_results_merged.csv
+full_results_compact.csv
